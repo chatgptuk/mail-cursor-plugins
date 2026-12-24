@@ -1,0 +1,28 @@
+{
+  "name": "mail-cursor-plugins",
+  "owner": {
+    "name": "CleanTempMail & GPTMail"
+  },
+  "metadata": {
+    "description": "Test email delivery with a temporary inbox from CleanTempMail or GPTMail.",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "cleantempmail",
+      "source": "cleantempmail",
+      "description": "Generate a temporary CleanTempMail address and inspect test messages and attachments. Requires a CleanTempMail API key. API quotas apply.",
+      "minClientVersions": {
+        "cursor": "3.13.0"
+      }
+    },
+    {
+      "name": "gptmail",
+      "source": "gptmail",
+      "description": "Generate a temporary GPTMail address and inspect test messages and attachments. Requires a GPTMail API key. API quotas apply.",
+      "minClientVersions": {
+        "cursor": "3.13.0"
+      }
+    }
+  ]
+}

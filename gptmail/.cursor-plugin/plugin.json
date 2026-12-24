@@ -1,0 +1,42 @@
+{
+  "name": "gptmail",
+  "displayName": "GPTMail",
+  "version": "1.0.0",
+  "minClientVersions": {
+    "cursor": "3.13.0"
+  },
+  "description": "Generate a temporary GPTMail address and inspect test messages and attachments. Requires a GPTMail API key. API quotas apply.",
+  "author": {
+    "name": "GPTMail"
+  },
+  "homepage": "https://mail.chatgpt.org.uk/",
+  "repository": "https://github.com/chatgptuk/mail-cursor-plugins",
+  "logo": "assets/logo.png",
+  "keywords": [
+    "gptmail",
+    "email testing",
+    "temporary email",
+    "qa",
+    "mcp"
+  ],
+  "category": "integrations",
+  "tags": [
+    "email",
+    "testing",
+    "mcp"
+  ],
+  "variables": {
+    "type": "object",
+    "properties": {
+      "GPTMAIL_API_KEY": {
+        "type": "string",
+        "title": "GPTMail API key",
+        "description": "Enter your GPTMail API key. See https://mail.chatgpt.org.uk/api/#api-mcp"
+      }
+    },
+    "required": [
+      "GPTMAIL_API_KEY"
+    ]
+  },
+  "mcpServers": "./mcp.json"
+}

@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "cleantempmail": {
+      "type": "http",
+      "url": "https://cleantempmail.com/mcp",
+      "headers": {
+        "X-API-Key": "${CLEANTEMPMAIL_API_KEY}"
+      }
+    }
+  }
+}
