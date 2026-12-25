@@ -5,13 +5,13 @@
   },
   "metadata": {
     "description": "Test email delivery with a temporary inbox from CleanTempMail or GPTMail.",
-    "version": "1.0.0"
+    "version": "1.1.0"
   },
   "plugins": [
     {
       "name": "cleantempmail",
       "source": "cleantempmail",
-      "description": "Generate a temporary CleanTempMail address and inspect test messages and attachments. Requires a CleanTempMail API key. API quotas apply.",
+      "description": "Test email delivery with a temporary CleanTempMail inbox. Connect via OAuth using your CleanTempMail API key. Calls can consume paid quota.",
       "minClientVersions": {
         "cursor": "3.13.0"
       }
@@ -19,7 +19,7 @@
     {
       "name": "gptmail",
       "source": "gptmail",
-      "description": "Generate a temporary GPTMail address and inspect test messages and attachments. Requires a GPTMail API key. API quotas apply.",
+      "description": "Test email delivery with a temporary GPTMail inbox. Connect via OAuth using your GPTMail API key. Calls can consume paid quota.",
       "minClientVersions": {
         "cursor": "3.13.0"
       }

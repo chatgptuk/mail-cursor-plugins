@@ -3,8 +3,11 @@
     "gptmail": {
       "type": "http",
       "url": "https://mail.chatgpt.org.uk/mcp",
-      "headers": {
-        "X-API-Key": "${GPTMAIL_API_KEY}"
+      "auth": {
+        "CLIENT_ID": "grok-gptmail",
+        "scopes": [
+          "mcp"
+        ]
       }
     }
   }
